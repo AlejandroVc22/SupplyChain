@@ -1,0 +1,10 @@
+{
+  "name": "supplychain",
+  "private": true,
+  "description": "Stack con Docker: npm install en la raíz, luego npm start (API :8080, Angular vía nginx :4200).",
+  "scripts": {
+    "start": "docker compose up --build",
+    "start:detach": "docker compose up --build -d",
+    "stop": "docker compose down"
+  }
+}

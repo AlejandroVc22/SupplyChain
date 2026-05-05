@@ -1,0 +1,26 @@
+## Root ignores (monorepo)
+## OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+## Secrets / keys
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+
+## Logs
+*.log
+
+## Build outputs
+**/target/
+**/dist/
+**/out-tsc/
+**/.angular/cache/
+
+## Dependencies
+**/node_modules/
+
