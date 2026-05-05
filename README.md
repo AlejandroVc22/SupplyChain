@@ -107,3 +107,5 @@ Backend desplegado como contenedor Docker en una instancia EC2 (Amazon Linux) y 
 
 - URL: `http://23.20.67.162:8080`
 - Nota: los endpoints protegidos devuelven `403/401` sin JWT (es esperado).
+
+Guía reproducible: ver `DEPLOY_AWS_EC2.md`.
